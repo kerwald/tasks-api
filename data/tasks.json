@@ -1,16 +1,1 @@
-[
-  {
-    "id": 1,
-    "descricao": "Calcular primos (concluído)",
-    "inicio": 1,
-    "fim": 1000,
-    "status": "concluido",
-    "resultado": [
-      2,
-      3,
-      5,
-      7,
-      11
-    ]
-  }
-]
+[]

@@ -1,10 +1,1 @@
-[
-  {
-    "id": 1,
-    "nome": "Worker-Alpha-Super",
-    "ip": "192.168.1.101",
-    "porta": 8081,
-    "capacidadeThreads": 32,
-    "status": "ocupado"
-  }
-]
+[]
