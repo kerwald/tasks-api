@@ -1,0 +1,177 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-11-26T22:50:00.000Z",
+  "__export_source": "insomnia.desktop.app:v2023.5.8",
+  "resources": [
+    {
+      "_id": "wrk_1",
+      "parentId": null,
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "name": "Backend Tasks & Workers API",
+      "description": "Atividade Prática - NestJS com persistência em JSON",
+      "_type": "workspace"
+    },
+    {
+      "_id": "fld_tasks",
+      "parentId": "wrk_1",
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "name": "Tasks",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_get_tasks",
+      "parentId": "fld_tasks",
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "url": "http://localhost:3000/tasks",
+      "name": "Listar tarefas (GET)",
+      "method": "GET",
+      "_type": "request"
+    },
+    {
+      "_id": "req_get_task_by_id",
+      "parentId": "fld_tasks",
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "url": "http://localhost:3000/tasks/1",
+      "name": "Tarefa por ID (GET)",
+      "method": "GET",
+      "_type": "request"
+    },
+    {
+      "_id": "req_post_task",
+      "parentId": "fld_tasks",
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "url": "http://localhost:3000/tasks",
+      "name": "Criar Tarefa (POST)",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"descricao\": \"Calcular primos\",\n  \"inicio\": 1,\n  \"fim\": 1000\n}"
+      },
+      "_type": "request"
+    },
+    {
+      "_id": "req_put_task",
+      "parentId": "fld_tasks",
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "url": "http://localhost:3000/tasks/1",
+      "name": "Atualizar todos os dados (PUT)",
+      "method": "PUT",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"descricao\": \"Calcular primos\",\n  \"inicio\": 1,\n  \"fim\": 1000,\n  \"status\": \"concluido\",\n  \"resultado\": [2, 3, 5, 7, 11]\n}"
+      },
+      "_type": "request"
+    },
+    {
+      "_id": "req_patch_task",
+      "parentId": "fld_tasks",
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "url": "http://localhost:3000/tasks/1",
+      "name": "Atualizar parcialmente (PATCH)",
+      "method": "PATCH",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"status\": \"em_execucao\"\n}"
+      },
+      "_type": "request"
+    },
+    {
+      "_id": "req_delete_task",
+      "parentId": "fld_tasks",
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "url": "http://localhost:3000/tasks/1",
+      "name": "Remover tarefa (DELETE)",
+      "method": "DELETE",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_workers",
+      "parentId": "wrk_1",
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "name": "Workers (Módulo Extra)",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_get_workers",
+      "parentId": "fld_workers",
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "url": "http://localhost:3000/workers",
+      "name": "Listar workers (GET)",
+      "method": "GET",
+      "_type": "request"
+    },
+    {
+      "_id": "req_get_worker_by_id",
+      "parentId": "fld_workers",
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "url": "http://localhost:3000/workers/1",
+      "name": "Worker por ID (GET)",
+      "method": "GET",
+      "_type": "request"
+    },
+    {
+      "_id": "req_post_worker",
+      "parentId": "fld_workers",
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "url": "http://localhost:3000/workers",
+      "name": "Criar Worker (POST)",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nome\": \"Worker-Alpha\",\n  \"ip\": \"192.168.1.101\",\n  \"porta\": 8081,\n  \"capacidadeThreads\": 16\n}"
+      },
+      "_type": "request"
+    },
+    {
+      "_id": "req_put_worker",
+      "parentId": "fld_workers",
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "url": "http://localhost:3000/workers/1",
+      "name": "Atualizar todos os dados do Worker (PUT)",
+      "method": "PUT",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nome\": \"Worker-Alpha-Super\",\n  \"ip\": \"192.168.1.101\",\n  \"porta\": 8081,\n  \"capacidadeThreads\": 32,\n  \"status\": \"ocupado\"\n}"
+      },
+      "_type": "request"
+    },
+    {
+      "_id": "req_patch_worker",
+      "parentId": "fld_workers",
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "url": "http://localhost:3000/workers/1",
+      "name": "Atualizar status do Worker (PATCH)",
+      "method": "PATCH",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"status\": \"manutencao\"\n}"
+      },
+      "_type": "request"
+    },
+    {
+      "_id": "req_delete_worker",
+      "parentId": "fld_workers",
+      "modified": 1700000000000,
+      "created": 1700000000000,
+      "url": "http://localhost:3000/workers/1",
+      "name": "Remover worker (DELETE)",
+      "method": "DELETE",
+      "_type": "request"
+    }
+  ]
+}
