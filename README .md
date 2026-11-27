@@ -1,6 +1,6 @@
 # NestJS API - Tarefas e Workers (Persistência em JSON)
 
-Projeto desenvolvido para a disciplina de **IPPD** (Laboratório de Sistemas Ubíquos e Paralelos - LUPS / CDTec / UFPel).
+Projeto desenvolvido para a disciplina de **IPPD** 
 
 ## 🚀 Sobre o Projeto
 
